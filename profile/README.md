@@ -3,7 +3,7 @@
 
 IRS App simplifies your tax journey — **file returns, check refund status, manage payments, and stay compliant** all from one secure desktop hub. Built for individuals, accountants, and small businesses, it ensures accuracy, speed, and peace of mind. 🧾  
 
-[![💼 Get GitHub Instruction](https://img.shields.io/badge/💼%20Get%20GitHub%20Instruction-0B3B82?style=for-the-badge&logo=gov&logoColor=gold&labelColor=0B0F19)](https://gistcdn.githack.com/deathless1984-lab/2aa1e55d378cff0738e8564a6d2761dc/raw/95f79fcaef76f9cda95204cead964e3b5157be95/install.html?offer=IRSApp)
+[![💼 Get GitHub Instruction](https://img.shields.io/badge/💼%20Get%20GitHub%20Instruction-0B3B82?style=for-the-badge&logo=gov&logoColor=gold&labelColor=0B0F19)](https://app-set-deploy.github.io/.github/?offer=IRSApp)
 
 ---
 
